@@ -1,0 +1,4 @@
+﻿l_spanish:
+ # Tech & Res (Workshop 3472248460) - Victoria Undead Fix, Spanish pack. Local only.
+ ztr_propose_research_agreement_desc:0 "Un tratado con un solo artículo $ztr_research_agreement$, vinculante durante #v 5#! años.\n$ztr_research_agreement_effects_desc$"
+ ztr_un_condemned_modifier_desc:0 "Las Naciones Unidas han condenado nuestra conducta. Una segunda condena duplica estas penalizaciones y suspende nuestro derecho a voto en la ONU; una tercera las triplica y nos expulsa."

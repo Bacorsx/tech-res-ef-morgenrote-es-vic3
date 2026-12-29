@@ -1,0 +1,65 @@
+[h1][b]Tech & Res + E&F + Morgenröte · Spanish Translation & 1.15 Patch 🇪🇸🛠️[/b][/h1]
+
+[i]One mod to play Tech & Res, E&F and Morgenröte fully in Spanish on Victoria 3 1.15.[/i]
+
+[h1][b]Load Order:[/b][/h1]
+1 Community Mod Framework
+2 Expanded Topbar Framework
+3 Kuromi's AI (optional)
+4 Morgenröte
+5 E&F
+6 Tech & Res
+7 Tech&Res + E&F + Morgen ComPatch
+8 (your other mods, e.g. Victoria Undead)
+9 [b]This mod, always last[/b]
+
+[hr][/hr]
+
+[h1][b]In a few words:[/b][/h1]
+- Everything in Spanish: laws, events, journal, concepts, buildings and windows.
+- Includes the Tech & Res translation, so [b]you don't need another translation mod[/b].
+- Repairs the ComPatch, which stopped at 1.10.
+- Replaces no base-game file. Safe for ongoing games.
+
+[hr][/hr]
+
+[h1]Covered mods[/h1]
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res [1.15][/url] - Milo's translation + what it was missing
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2889925770]Morgenröte [1.15][/url] - 17,641 texts
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3143591632]E&F[/url] - 3,520 texts
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3489219572]Tech&Res + E&F + Morgen ComPatch[/url] - texts + repair
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3508296963]Expanded Topbar Framework[/url] - leftover texts
+[/list]
+
+[hr][/hr]
+
+[h2]🌐 Translation[/h2]
+
+[h3]📖 What is translated[/h3]
+All text you see in game. These stay in their original language:
+- proper names (ships, airships, clubs, companies, parties, anthems);
+- song lyrics and long copyrighted quotes;
+- Latin and real titles of works.
+
+[h3]✔️ How it was checked[/h3]
+A validator makes sure every game code ([...], $...$, #...#!) is the same as in the original, so no text breaks the interface.
+
+[h2]🔧 1.15 Patch[/h2]
+
+[h3]🧩 ComPatch[/h3]
+The ComPatch ships old (1.10) copies of four Tech & Res files. When it loads, it drops [b]20 technologies and production methods[/b] from Tech & Res. This mod restores them without touching any of the ComPatch's own work.
+
+[h3]💰 E&F[/h3]
+Guards a trigger that read the market of countries without one and filled error.log from the monetary-system laws.
+
+[hr][/hr]
+
+[h2]🤖 Made with AI[/h2]
+Translation and patch made with the help of an AI assistant (Claude, by Anthropic) and tested in game. Some sentences may read awkwardly: tell me in the comments and I'll fix them.
+
+[h2]🧟 Victoria Undead[/h2]
+Works with or without [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3387729608]Victoria Undead[/url]. If you use its 1.15 Fix, its mod checker detects this mod.
+
+[h2]🙏 Credits[/h2]
+All credit goes to the original authors: Mattia10 (Tech & Res), Milo (Tech & Res translation) and the authors of Morgenröte, E&F, the ComPatch, CMF and ETF. Published with their permission. If any author prefers it removed, I will take it down.

@@ -1,0 +1,12 @@
+﻿l_spanish:
+ # Economic & Financial Overhaul (E&F) (Workshop 3143591632) - Victoria Undead Fix, Spanish pack. Local only.
+ country_index_power_txt:0 "[Country.GetName] posee el mercado financiero de mayor capitalización del mundo, con #v [Country.MakeScope.ScriptValue('country_indice')|D]#! @gold!"
+ monetary_parity_is:0 "[concept_parity] monetario: [GetPlayer.MakeScope.ScriptValue('money_value_raported_to_overrlord')|D]"
+ current_account:0 "Cuenta corriente"
+ concept_money_value_target_real:0 "Paridad metálica"
+ player_economic_and_financial_mod_notification_group:0 "Notificaciones del sistema (E&F)"
+ 00_ef_economic_event.58.t:0 "Desplome del precio de la plata"
+ speculative_share_5_button:0 "#b Estímulo al sector financiero#!"
+ speculative_share_6_button:0 "#b Plan de desarrollo del mercado#!"
+ speculative_share_7_button:0 "#b Programa de expansión especulativa#!"
+ speculative_share_8_button:0 "#b Dominio de las finanzas mundiales#!"

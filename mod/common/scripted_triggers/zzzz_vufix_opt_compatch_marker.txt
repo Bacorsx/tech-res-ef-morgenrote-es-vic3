@@ -1,0 +1,4 @@
+﻿# Lets the Victoria Undead Fix mod checker know this optional is loaded.
+REPLACE_OR_CREATE:vufix_opt_compatch_loaded = {
+	always = yes
+}

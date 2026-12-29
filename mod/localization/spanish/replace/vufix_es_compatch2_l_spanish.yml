@@ -1,0 +1,13 @@
+﻿l_spanish:
+ # Tech&Res + E&F + Morgen ComPatch (Workshop 3489219572) - Victoria Undead Fix, Spanish pack. Local only.
+ mr_science_geologist_oil_button:0 "Prospectar petróleo o gas"
+ agassiz.100.s:0 "Plata."
+ je_agassiz_find_silver_project:0 "Buscar plata"
+ je_agassiz_find_commonores_project:0 "Buscar minerales comunes"
+ je_agassiz_find_bauxite_project:0 "Buscar bauxita"
+ je_agassiz_find_copper_project:0 "Buscar cobre"
+ je_agassiz_find_rare_earths_project:0 "Buscar tierras raras"
+ je_agassiz_find_advancedores_project:0 "Buscar minerales avanzados"
+ je_agassiz_find_gas_project:0 "Buscar gas"
+ je_agassiz_find_coal_project_reason:0 "Tu [concept_agassiz_geologist], el Dr. [ROOT.Var('agassiz_geologist_var').GetCharacter.GetLastName], busca febrilmente vetas de mineral en [JournalEntry.GetTarget.GetBuilding.GetName] de [JournalEntry.GetTarget.GetBuilding.GetState.GetName].\n$mr_divider_for_je$\nEl proyecto avanzará cada mes. Cuando el progreso llegue a [JournalEntry.GetTotalGoalValue|V0], el edificio recibirá el nuevo modificador.\n$mr_divider_for_je$\nProgreso mensual actual: #underline #tooltip:[GetRawTextTooltipTag('agassiz_monthly_geologist_improvement_progress_var_tt')] [GetPlayer.MakeScope.GetVariable('agassiz_monthly_geologist_improvement_progress_var').GetValue|2+] #!#!"
+ agassiz_building_has_production_modifier_tt:0 "[JournalEntry.GetTarget.GetBuilding.GetName] tiene el modificador #V $agassiz_building_production_mult_modifier$#!."

@@ -1,0 +1,44 @@
+{
+  "name": "Tech & Res + E&F + Morgenröte - Traducción al español y parche 1.15",
+  "id": "mods_es_tr_ef_morgenrote",
+  "version": "1.0.0",
+  "supported_game_version": "1.15.*",
+  "short_description": "Traduce al español lo que sigue en inglés en Tech & Res, E&F, Morgenröte, su ComPatch, CMF y ETF, y repara el ComPatch (1.10) para 1.15. Cargar al final.",
+  "tags": [
+    "Translation",
+    "Fixes"
+  ],
+  "relationships": [
+    {
+      "rel_type": "dependency",
+      "id": "3472248460",
+      "display_name": "Tech & Res",
+      "resource_type": "mod",
+      "version": "*"
+    },
+    {
+      "rel_type": "dependency",
+      "id": "3143591632",
+      "display_name": "Economic & Financial Overhaul (E&F)",
+      "resource_type": "mod",
+      "version": "*"
+    },
+    {
+      "rel_type": "dependency",
+      "id": "2889925770",
+      "display_name": "Morgenröte",
+      "resource_type": "mod",
+      "version": "*"
+    },
+    {
+      "rel_type": "dependency",
+      "id": "3489219572",
+      "display_name": "Tech&Res + E&F + Morgen ComPatch",
+      "resource_type": "mod",
+      "version": "*"
+    }
+  ],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}

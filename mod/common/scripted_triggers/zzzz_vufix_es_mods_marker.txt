@@ -1,0 +1,4 @@
+﻿# Victoria Undead Fix - Spanish pack: lets the mod checker know the pack is loaded.
+REPLACE_OR_CREATE:vufix_es_mods_loaded = {
+	always = yes
+}
